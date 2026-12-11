@@ -33,15 +33,16 @@
 
 </head>
 
+
+
 <body>
         
-    <header>
+    <header class="sticky-top">
 
         <!--Header link and Site Branding-->
         <div class="container-fluid">
         
             <a href="index.html" class="navbar-brand schoolbell">LAURENS TEACHER SITE</a>
-                <i class="bi bi-apple"></i>
         </div>
 
        
@@ -53,7 +54,7 @@
 
 <div>
     <nav>
-        <ul class="nav nav-underline justify-content-center" role="tablist">
+        <ul class="nav nav-underline justify-content-center mt-5 mb-5" role="tablist">
 
             <li class="nav-item">
                 <button class="nav-link active"
@@ -67,18 +68,36 @@
             <li class="nav-item">
                 <button class="nav-link"
                         data-bs-toggle="tab"
-                        data-bs-target="#Education"
+                        data-bs-target="#Semester1"
                         type="button">
-                    Education
+                    Semester 1
                 </button>
             </li>
 
             <li class="nav-item">
                 <button class="nav-link"
                         data-bs-toggle="tab"
-                        data-bs-target="#Projects"
+                        data-bs-target="#Semester2"
                         type="button">
-                    Projects
+                    Semester 2
+                </button>
+            </li>
+
+             <li class="nav-item">
+                <button class="nav-link"
+                        data-bs-toggle="tab"
+                        data-bs-target="#Semester3"
+                        type="button">
+                    Semester 3
+                </button>
+            </li>
+
+             <li class="nav-item">
+                <button class="nav-link"
+                        data-bs-toggle="tab"
+                        data-bs-target="#Semester4"
+                        type="button">
+                    Semester 4
                 </button>
             </li>
 
@@ -87,24 +106,83 @@
 
     <div class="tab-content">
 
-        <div class="tab-pane fade show active center" id="About_Me">
-           <div class="container-fluid center">
-            <h1>
-                Meet The Teacher
-            </h1>
-           </div>
+
+
+
+
+<!--THIS IS PANE 1 FOR MEET THE TEACHER AND THE HOME PAGE-->
+        <div class="tab-pane fade show active center mt-5" id="About_Me">
+
+
+
+           <div class="container py-5">
+                <div class="row justify-content-center align-items-center g-5">
+
+                    <div class="col-md-6">
+                        <h2>Why do I want to teach?</h2>
+
+                        <p>
+                            I want to teach because while teaching I get the opportunity
+                            to meet my students where they are and help to show them
+                            the joys of learning. While teaching I aspire to create a
+                            loving, inclusive, fun, and safe learning environment
+                            where my students can flourish and find their joy for learning.
+                        </p>
+
+
+                        <a href="Meet the teacher.pdf" id="MTT" style="font-size: 40px;">Meet The Teacher</a>
+                    </div>
+
+                    <div class="col-md-6">
+                        <img src="L1.jpeg" alt="Picture of The Teacher" class="img-fluid">
+                    </div>
+
+                </div>
+            </div>
+
+
+
         </div>
 
-        <div class="tab-pane fade" id="Education">
+
+
+        <div class="tab-pane fade" id="#Semester1">
             Education content goes here.
         </div>
 
-        <div class="tab-pane fade" id="Projects">
+
+
+        <div class="tab-pane fade" id="#Semester2">
+            Projects content goes here.
+        </div>
+
+         <div class="tab-pane fade" id="#Semester3">
+            Projects content goes here.
+        </div>
+
+         <div class="tab-pane fade" id="#Semester4">
             Projects content goes here.
         </div>
 
     </div>
 </div>
+
+
+<footer class="fixed-bottom">
+
+        <div class="text-center">
+
+            <div>
+
+                <h4>Lets connect</h3>
+
+                     <a href="mailto:lwelchteaches28@gmail.com" class="text-danger">EMAIL ME</a>
+            </div>
+
+        </div>
+
+
+</footer>
 
 
 </main>
