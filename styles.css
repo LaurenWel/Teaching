@@ -85,3 +85,13 @@ footer {
     font-size: small;
 }
 
+.cied {
+    border: 5px, gold, outset;
+    color: black;
+
+}
+
+ul {
+
+    list-style-type: none;
+}
